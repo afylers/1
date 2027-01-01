@@ -18,7 +18,7 @@ def basic_sigmoid(x):
     """
     # your implementation of task 1.1 goes here, don't forget to return the
     # correct result instead of the stub/default answer of 0.0 here
-    return 0.0
+    return 1/(1+math.exp(-x))
 
 def sigmoid(x):
     """Compute sigmoid of the input parameter x and return. In this version
