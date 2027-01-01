@@ -16,8 +16,6 @@ def basic_sigmoid(x):
     scalar float/double - The sigmoid of the input scalar parameter x is calculated and
         returned.
     """
-    # your implementation of task 1.1 goes here, don't forget to return the
-    # correct result instead of the stub/default answer of 0.0 here
     return 1/(1+math.exp(-x))
 
 def sigmoid(x):
@@ -35,8 +33,7 @@ def sigmoid(x):
     s - Result will be of the same shape as the input and will be the element wise
       calculation of the sigmoid for all values given as input.
     """
-    # your implementation of task 1.1 goes here
-    return np.array([0])
+    return 1/(1+np.exp(-x))
 
 def sigmoid_grad(x):
     """Compute the gradient (also called the slope or derivative) of the sigmoid function with respect
