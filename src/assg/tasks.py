@@ -49,8 +49,8 @@ def sigmoid_grad(x):
     ds - The computed gradients of the sigmoid of x with respect to the x inputs.
     
     """
-    # your implementaiton of task 1.2 goes here
-    return np.array([0])
+    s = sigmoid(x)
+    return s*(1-s)
 
 def standard_scalar(x):
     """Implement the standard feature scaling operation on the input array
