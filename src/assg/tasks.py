@@ -110,8 +110,12 @@ def one_hot(category):
     one_hot_array - Returns an array of shape (n, m) for the n input samples where m is the number of
       unique categories found in the input.
     """
-    # your implementation of task 1.5 goes here
-    return np.array([0])
+    unique_categories = np.unique(category)
+    distinct_categories = len(unique_categories)
+    one_hot_array = np.zeros((len(category), distinct_categories))
+    for i, cat in enumerate(category):
+        one_hot_array[i, np.where(unique_categories == cat)[0][0]] = 1
+    return one_hot_array
 
 def mae(y_pred, y_true):
     """This function computes the L1 loss.  We expect 2 vectors of the
