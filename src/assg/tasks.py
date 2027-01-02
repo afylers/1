@@ -90,8 +90,8 @@ def softmax(x):
     -------
     s - A numpy matrix with the same shape (m, n) as the input argument x, with the computed softmax of x
     """
-    # your implementation of task 1.4 goes here
-    return np.array([0])
+    exp_x = np.exp(x)
+    return exp_x / np.sum(exp_x, axis=1, keepdims=True)
 
 def one_hot(category):
     """One hot encode a numpy array of string categorical data.  This function
