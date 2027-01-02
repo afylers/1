@@ -71,8 +71,10 @@ def standard_scalar(x):
     sigma - Returns a vector of the standard deviation of each original feature column.
       The vector also has shape (m,)
     """
-    # your implementation of task 1.3 goes here
-    return np.array([0]), np.array([0]), np.array([0])
+    mu = np.mean(x, axis=0)
+    sigma = np.std(x, axis=0)
+    x_scaled = (x - mu)/sigma 
+    return x_scaled, mu, sigma
 
 def softmax(x):
     """Calculates the softmax for each row of the input 2-D tensor matrix x.
