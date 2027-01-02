@@ -126,8 +126,7 @@ def mae(y_pred, y_true):
     -------
     loss - the value of the L1 (absolute value) loss function for y_pred and y_true
     """
-    # your implementation of task 2.1 goes here
-    return 0.0
+    return np.mean(np.abs(y_pred - y_true))
 
 def rmse(y_pred, y_true):
     """This function computes the mean squared error / L2 loss function.  We expect 2 vectors of the
@@ -143,4 +142,4 @@ def rmse(y_pred, y_true):
     loss - the value of the L2 / MSE loss function for y_pred and y_true
     """
     # your implementation of task 2.2 goes here
-    return 0.0
+    return np.sqrt(np.mean((y_pred - y_true) ** 2))
